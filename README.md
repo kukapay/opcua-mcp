@@ -48,6 +48,10 @@ The server exposes five tools:
 - "What’s the value of node ns=2;i=2?" → Returns the current value.
 - "Set node ns=2;i=3 to 100." → Writes 100 to the node.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-opcua-mcp).
+
 ## Installation
 
 ### Prerequisites
